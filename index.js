@@ -11,6 +11,7 @@ const { getReportingDataFilter } = require('./app/helpers/get-reporting-data-fil
 const { getSchemeBatchProperties } = require('./app/scheme-properties/get-scheme-batch-properties')
 const { getSchemeFromBatchFileName } = require('./app/scheme-properties/get-scheme-from-batch-file-name')
 const { getSchemeIdFromPillar } = require('./app/scheme-id/get-scheme-id-from-pillar')
+const { getSchemeIdFromSchemeName } = require('./app/scheme-id/get-scheme-id-from-scheme-name')
 const { getSchemeIdFromSourceSystem } = require('./app/scheme-id/get-scheme-id-from-source-system')
 const { getSchemeIds } = require('./app/scheme-id/get-scheme-ids')
 const { getSchemeNameFromSchemeId } = require('./app/scheme-name/get-scheme-name-from-scheme-id')
@@ -42,6 +43,7 @@ module.exports = {
   getSchemeBatchProperties,
   getSchemeFromBatchFileName,
   getSchemeIdFromPillar,
+  getSchemeIdFromSchemeName,
   getSchemeIdFromSourceSystem,
   getSchemeIds,
   getSchemeNameFromSchemeId,
