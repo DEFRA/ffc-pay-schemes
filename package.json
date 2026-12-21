@@ -27,7 +27,7 @@
   },
   "homepage": "https://github.com/DEFRA/ffc-pay-schemes#readme",
   "devDependencies": {
-    "eslint": "10.14.0",
+    "eslint": "10.17.0",
     "husky": "9.1.7",
     "jest": "30.4.2",
     "jest-junit": "17.0.0",
